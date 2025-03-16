@@ -21,6 +21,23 @@ Create software that will help improve the quality of the user's evenings by org
 
 ### Use Cases
   * UC1: Collect name and location of recommended shows/movies
-    * FR1: 
+    * [FR1: User enters name of movie or show](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/1) 
+    * [FR2: User selects if the program is a movie or a show](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/2) 
+    * [FR3: User enters the name of the streaming service location of the program](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/3) 
+    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/4) 
+
+
+  * UC2: Mark whether the movie, show, or episode was watched
+    * [FR5: The user enters if they have completely watched the movie/show](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/5)
+    * [FR6: If the program is a show the user can enter the last season and episode watched](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/6)
+    * [FR7: User saves the changes to the program](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/7)
+
+
+  * UC:3 Prioritize unwatched shows/movies
+    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/8)
+    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/9)
+    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/10)
+    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/11)
+ 
 
 
