@@ -19,7 +19,7 @@
 Create software that will help improve the quality of the user's evenings by organizing the priority and locations of watched and recommended movies and shows.
 
 ## Use Cases
-  * UC1: Collect name and location of recommended shows/movies<br />
+  * **UC1**: Collect name and location of recommended shows/movies<br />
 [Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#enter-a-new-program)
     * Functional Requirements:
       * [FR1: User enters name of movie or show](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/1) 
@@ -30,7 +30,7 @@ Create software that will help improve the quality of the user's evenings by org
       * [NFR1: UI should be easy to use](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/12)
       * [NFR2: UI should should have a pleasant look](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/13) 
 
-  * UC2: Mark whether the movie, show, or episode was watched<br />
+  * **UC2**: Mark whether the movie, show, or episode was watched<br />
 [Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#enter-last-episode-watched)
     * Functional Requirements:
       * [FR5: The user enters if they have completely watched the movie/show](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/5)
@@ -40,7 +40,7 @@ Create software that will help improve the quality of the user's evenings by org
       * [NFR1: UI should be easy to use](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/12)
       * [NFR2: UI should should have a pleasant look](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/13) 
 
-  * UC:3 Prioritize unwatched shows/movies<br />
+  * **UC3**: Prioritize unwatched shows/movies<br />
 [Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#choose-the-next-show-to-watch)
     * Functional Requirements:
       * [FR8: User chooses the next show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/8)
