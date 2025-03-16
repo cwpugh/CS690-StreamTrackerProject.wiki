@@ -34,10 +34,10 @@ Create software that will help improve the quality of the user's evenings by org
 
 
   * UC:3 Prioritize unwatched shows/movies
-    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/8)
-    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/9)
-    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/10)
-    * [FR4: Save the movie or show in a list](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/11)
+    * [FR8: User chooses the next show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/8)
+    * [FR9: User ranks the second show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/9)
+    * [FR10: User ranks the third show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/10)
+    * [FR11: User saves the ranking order](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/11)
  
 
 
