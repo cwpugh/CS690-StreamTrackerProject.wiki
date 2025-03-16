@@ -39,5 +39,6 @@ Create software that will help improve the quality of the user's evenings by org
     * [FR10: User ranks the third show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/10)
     * [FR11: User saves the ranking order](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/11)
  
-
+## Constraints
+Create software that will help improve the quality of the user's evenings by organizing the priority and locations of watched and recommended movies and shows.
 
