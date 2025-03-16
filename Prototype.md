@@ -1,4 +1,4 @@
-## Initial Basic Prototype
+## Initial Basic Prototype (Without enhancements)
 
 ### Enter a New Program
 
