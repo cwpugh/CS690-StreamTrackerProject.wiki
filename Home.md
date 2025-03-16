@@ -41,7 +41,7 @@ Create software that will help improve the quality of the user's evenings by org
 
 
 
-  * UC:3 Prioritize unwatched shows/movies<br .>
+  * UC:3 Prioritize unwatched shows/movies<br />
 [Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#choose-the-next-show-to-watch)
     * [FR8: User chooses the next show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/8)
     * [FR9: User ranks the second show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/9)
@@ -52,5 +52,6 @@ Create software that will help improve the quality of the user's evenings by org
 
  
 ## Constraints
-Create software that will help improve the quality of the user's evenings by organizing the priority and locations of watched and recommended movies and shows.
+  * C1: Program must be written in dotnet C# as a console program
+  * C2: Project must be completed by April 25, 2025
 
