@@ -53,6 +53,7 @@ Create software that will help improve the quality of the user's evenings by org
 
  
 ## Constraints
-  * C1: Program must be written in .NET C# as a console program
-  * C2: Project must be completed by April 25, 2025
+  * C1: Program must be written in .NET version 8
+  * C2: Program must use a console project as the user interface
+  * C3: Project must be completed by April 25, 2025
 
