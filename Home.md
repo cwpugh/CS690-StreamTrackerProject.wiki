@@ -31,7 +31,8 @@ Create software that will help improve the quality of the user's evenings by org
  
 
 
-  * UC2: Mark whether the movie, show, or episode was watched
+  * UC2: Mark whether the movie, show, or episode was watched<br />
+[Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#enter-last-episode-watched)
     * [FR5: The user enters if they have completely watched the movie/show](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/5)
     * [FR6: If the program is a show the user can enter the last season and episode watched](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/6)
     * [FR7: User saves the changes to the program](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/7)
@@ -40,7 +41,8 @@ Create software that will help improve the quality of the user's evenings by org
 
 
 
-  * UC:3 Prioritize unwatched shows/movies
+  * UC:3 Prioritize unwatched shows/movies<br .>
+[Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#choose-the-next-show-to-watch)
     * [FR8: User chooses the next show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/8)
     * [FR9: User ranks the second show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/9)
     * [FR10: User ranks the third show to watch](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/10)
