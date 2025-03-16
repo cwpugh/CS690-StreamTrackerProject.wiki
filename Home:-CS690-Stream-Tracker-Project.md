@@ -17,7 +17,7 @@
 ## Business Requirement
 Create software that will help improve the quality of the user's evenings by organizing the priority and locations of watched and recommended movies and shows.
 
-### Use Cases
+## Use Cases
   * UC1: Collect name and location of recommended shows/movies<br />
 [Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#enter-a-new-program)
     * Functional Requirements:
