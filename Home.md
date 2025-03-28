@@ -16,7 +16,7 @@
 >As Lucas winds down for the day, he thinks about how much he loves discovering new shows and movies but wishes he had a way to stay organized. “If I could track what I’ve watched, what I want to watch, and where to find it, my evenings would be so much better,” he resolves.
 
 ## Business Requirement
-Create software that will help improve the quality of the user's evenings by organizing the priority and locations of watched and recommended movies and shows.
+Create software that will help improve the quality of the user's evenings by organizing the priority and locations of watched and recommended movies and shows and reducing the time it takes to find a program to watch by 50%.
 
 ## Use Cases
   * **UC1**: Collect name and location of recommended shows/movies<br />
@@ -29,6 +29,8 @@ Create software that will help improve the quality of the user's evenings by org
     * Non-Functional Requirements:
       * [NFR1: UI should be easy to use](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/12)
       * [NFR2: UI should should have a pleasant look](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/13) 
+      * [NFR3: Code should be formatted in a consistent manner to ensure readability](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/14)
+
 
   * **UC2**: Mark whether the movie, show, or episode was watched<br />
 [Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#enter-last-episode-watched)
@@ -38,7 +40,8 @@ Create software that will help improve the quality of the user's evenings by org
       * [FR7: User saves the changes to the program](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/7)
     * Non-Functional Requirements:
       * [NFR1: UI should be easy to use](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/12)
-      * [NFR2: UI should should have a pleasant look](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/13) 
+      * [NFR2: UI should should have a pleasant look](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/13)
+      * [NFR3: Code should be formatted in a consistent manner to ensure readability](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/14)
 
   * **UC3**: Prioritize unwatched shows/movies<br />
 [Prototype](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Prototype#choose-the-next-show-to-watch)
@@ -50,6 +53,8 @@ Create software that will help improve the quality of the user's evenings by org
     * Non-Functional Requirements:
       * [NFR1: UI should be easy to use](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/12)
       * [NFR2: UI should should have a pleasant look](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/13) 
+      * [NFR3: Code should be formatted in a consistent manner to ensure readability](https://github.com/cwpugh/CS690-StreamTrackerProject/issues/14)
+
 
  
 ## Constraints
