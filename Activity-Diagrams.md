@@ -1,12 +1,14 @@
 # UC1: Collect name and location of recommended shows/movies
 
 
-![UC1](https://github.com/user-attachments/assets/8078f2ae-780f-4a82-8eb4-ddaeac37e7fe)
+
+![UC1](https://github.com/user-attachments/assets/c3c76a01-591f-4fbc-9313-506a8e1b0187)
 
 
 # UC2: Mark whether the movie, show, or episode was watched
 
-![UC2](https://github.com/user-attachments/assets/f804415b-6c4e-480d-af4d-6c0a5056d829)
+![UC2](https://github.com/user-attachments/assets/133f15f8-14b7-4edc-891f-545119a1653f)
+
 
 
 # UC3: Prioritize unwatched shows/movies
