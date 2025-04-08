@@ -1,5 +1,8 @@
 ## v1.0.0 User Instructions
 Please note that this is a basic initial release to make sure we are on track with what the user wants as the highest priorities in the program. More functionality and a more polished user interface will be added in later versions.
+### Running the Application
+These are instructions for the user once the program is running. If you need instructions for running the program, please visit [https://github.com/xoqem/CS690-WatchTrackerProject/wiki/Deployment-Document](https://github.com/xoqem/CS690-WatchTrackerProject/wiki/Deployment-Document)
+
 ### Main Menu
 When you start the program you will arrive at the main menu. Choose 1, 2, or 3 from this menu.<br><br>
 ![image](https://github.com/user-attachments/assets/77099b33-1669-4e63-839c-347e41203598)
