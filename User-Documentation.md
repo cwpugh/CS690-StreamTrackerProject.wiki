@@ -1,5 +1,12 @@
 ## v1.0.0 User Instructions
 Please note that this is a basic initial release to make sure we are on track with what the user wants as the highest priorities in the program. More functionality and a more polished user interface will be added in later versions.
+### Contents
+* [Running the Application](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#running-the-application)
+* [Main Menu](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#main-menu)
+* [Entering a New Program](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#entering-a-new-program)
+* [List Your Current Programs](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#list-your-current-programs)
+* [Exit the Program](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#exit-the-program)
+
 ### Running the Application
 This document contains instructions for the user once the program is installed and running. If you need instructions for installing and running the program, please visit [https://github.com/xoqem/CS690-WatchTrackerProject/wiki/Deployment-Document](https://github.com/xoqem/CS690-WatchTrackerProject/wiki/Deployment-Document)
 
