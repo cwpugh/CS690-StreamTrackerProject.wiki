@@ -1,1 +1,2 @@
-![Domain Model](https://github.com/user-attachments/assets/4aba8d84-f84b-458e-ae50-07c92e1a19ad)
+![Domain Model - updated](https://github.com/user-attachments/assets/6c521956-6742-4778-b32e-6d62fdb922fd)
+
