@@ -3,9 +3,9 @@ This release contains all of the user requirements and adds an improved menu sys
 ### Contents
 * [Running the Application](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#running-the-application)
 * [Main Menu](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#main-menu)
-* [Programs Menu](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation/_edit#programs-menu)
-* [Streaming Services Menu](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation/_edit#streaming-services-menu)
-* [What's up Next?](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation/_edit#whats-up-next)
+* [Programs Menu](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation/#programs-menu)
+* [Streaming Services Menu](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation/#streaming-services-menu)
+* [What's up Next?](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation/#whats-up-next)
 * [Exit the Program](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#exit-the-program)
 
 ### Running the Application
