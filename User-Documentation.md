@@ -58,17 +58,17 @@ Use the streaming services menu to add, edit, and view a list of streaming servi
 
 #### Adding a new streaming service
 * Select `Enter a new streaming service` from the streaming services menu to enter a new streaming service into your list.
-* Add the name of the service and if you have a current subscription to the service. <br>
-<img width="382" alt="AddStreamingService" src="https://github.com/user-attachments/assets/5e698c36-a241-4ff3-9869-10542ea0d87f" /><br>
+* Add the name of the service and if you have a current subscription to the service. <br><br>
+<img width="382" alt="AddStreamingService" src="https://github.com/user-attachments/assets/5e698c36-a241-4ff3-9869-10542ea0d87f" /><br><br>
 
 #### Listing current streaming services
-* Select `List current streaming services` from the streaming services menu to see a list of the streaming services added.<br>
-<img width="361" alt="ListStreamingServices" src="https://github.com/user-attachments/assets/85b36986-4b5c-4f49-95f5-9026e2e7af0d" /><br>
+* Select `List current streaming services` from the streaming services menu to see a list of the streaming services added.<br><br>
+<img width="361" alt="ListStreamingServices" src="https://github.com/user-attachments/assets/85b36986-4b5c-4f49-95f5-9026e2e7af0d" /><br><br>
 * Press any key to return to the streaming services menu.
 
 #### Editing current streaming services
 * Select `Edit streaming services` to make changes to one of the saved streaming services.
-* Select the service you would like to edit.<br>
+* Select the service you would like to edit.<br><br>
 <img width="211" alt="EditStreamingService" src="https://github.com/user-attachments/assets/19fd9eeb-8929-4793-aa3d-e58e1eae7fad" /><br>
 * Answer the questions to change the streaming service information.
 
