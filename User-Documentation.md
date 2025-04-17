@@ -21,7 +21,7 @@ When you start the program you will arrive at the main menu. Use the arrow keys 
 
 
 ### Programs Menu
-Use the programs menu to manage the programs you watch.<br>
+Use the programs menu to manage the programs you watch.<br><br>
 <img width="272" alt="ProgramsMenu" src="https://github.com/user-attachments/assets/49b00eb2-822b-404d-95f0-7fe0998d7085" />
 
 #### Entering a new program
@@ -31,29 +31,29 @@ Use the programs menu to manage the programs you watch.<br>
 
 #### Listing your current programs
 * Select `List current programs` from the main menu to list your current programs
-* Your program listing will be displayed on the screen. Press any key to return to the programs menu.<br>
+* Your program listing will be displayed on the screen. Press any key to return to the programs menu.<br><br>
 <img width="443" alt="ListPrograms" src="https://github.com/user-attachments/assets/79fd3f03-7953-4e76-9ca6-b7f9b9f854c4" />
 
 #### Editing your programs
 * Select `Edit a program` to make changes to one of your saved programs.
 * Choose a program in the list that you want to edit.<br><br>
-<img width="232" alt="EditProgram" src="https://github.com/user-attachments/assets/635272be-90cc-47d1-a927-cefa343cb6f5" /><br>
-* Choose the information that you would like to change. The current program information is displayed at the top of the screen.<br>
-<img width="385" alt="EditProgram2" src="https://github.com/user-attachments/assets/095262b6-9dcf-46ec-a07e-4a0d4fd348ee" /><br>
-* Enter the new information for the program.<br>
-<img width="370" alt="EditProgramName" src="https://github.com/user-attachments/assets/c2db8e8f-40aa-4860-b2e2-98dd52073a46" /><br>
+<img width="232" alt="EditProgram" src="https://github.com/user-attachments/assets/635272be-90cc-47d1-a927-cefa343cb6f5" /><br><br>
+* Choose the information that you would like to change. The current program information is displayed at the top of the screen.<br><br>
+<img width="385" alt="EditProgram2" src="https://github.com/user-attachments/assets/095262b6-9dcf-46ec-a07e-4a0d4fd348ee" /><br><br>
+* Enter the new information for the program.<br><br>
+<img width="370" alt="EditProgramName" src="https://github.com/user-attachments/assets/c2db8e8f-40aa-4860-b2e2-98dd52073a46" /><br><br>
 * When you are done editing, select `Return to Programs Menu`.
 
 #### Selecting your next three programs to watch
 * To prioritize the next three programs you would like to watch, select `Choose programs to watch next` from the Programs Menu.
-* Select the first, second, and third programs you would like to watch.<br>
+* Select the first, second, and third programs you would like to watch.<br><br>
 <img width="383" alt="WatchThird" src="https://github.com/user-attachments/assets/b9be253c-14ec-4878-ae8d-7b68ba494fc6" />
 
 #### Returning to the main menu
 * To return to the main menu, select `Return to the main menu` from the programs menu.
 
 ### Streaming Services Menu
-Use the streaming services menu to add, edit, and view a list of streaming services.<br>
+Use the streaming services menu to add, edit, and view a list of streaming services.<br><br>
 <img width="347" alt="StreamingServicesMenu" src="https://github.com/user-attachments/assets/06ce951f-d8d9-45d3-87a4-37771c49938f" /><br>
 
 #### Adding a new streaming service
@@ -76,7 +76,7 @@ Use the streaming services menu to add, edit, and view a list of streaming servi
 * To return to the main menu, select `Return to main menu` from the streaming services menu.
 
 ### What's up Next?
-Choose `What's up Next` from the main menu to see a quick list of the next three shows you want to watch.<br>
+Choose `What's up Next` from the main menu to see a quick list of the next three shows you want to watch.<br><br>
 <img width="475" alt="WhatIsNext" src="https://github.com/user-attachments/assets/1ba6adb2-dfbf-48a3-a8bd-614cb986325a" />
 
 ### Exit the program
