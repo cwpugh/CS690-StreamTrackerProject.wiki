@@ -8,7 +8,7 @@ Please note that this is a basic initial release to make sure we are on track wi
 * [Exit the Program](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#exit-the-program)
 
 ### Running the Application
-This document contains instructions for the user once the program is installed and running. If you need instructions for installing and running the program, please visit [https://github.com/xoqem/CS690-WatchTrackerProject/wiki/Deployment-Document](https://github.com/xoqem/CS690-WatchTrackerProject/wiki/Deployment-Document)
+This document contains instructions for the user once the program is installed and running. If you need instructions for installing and running the program, please visit [https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Deployment-Documentation](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/Deployment-Documentation)
 
 ### Main Menu
 When you start the program you will arrive at the main menu. Choose 1, 2, or 3 from this menu.<br><br>
