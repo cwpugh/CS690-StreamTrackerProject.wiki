@@ -14,10 +14,11 @@ For ease of use, we will use GitHub Codespaces for the development of this proje
 ### Current Modules in the Program
 * Program.cs - Main program code
 * ConsoleUI.cs - Code for running the user interface
-* FileSaver.cs - Saves created files so that lists persist
+* FileSaver.cs - Code for saving files so that lists persist
 * ProgramsMgt.cs - Code for managing the programs (movies/shows)
 * StreamingServiceMgt.cs - Code for managing streaming services
 * WhatsNextMgt.cs - Code for managing the next shows to watch
+* Helper.cs - Code containing helper functions
 
 ### Running Unit Tests from Codespaces
 * Open a new terminal
