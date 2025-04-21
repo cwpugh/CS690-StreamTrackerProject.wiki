@@ -1,4 +1,4 @@
-## v2.0.0 User Instructions
+## User Instructions
 This release contains all of the user requirements and adds an improved menu system
 ### Contents
 * [Running the Application](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation#running-the-application)
