@@ -1,4 +1,4 @@
-This page contains information for development in the initial stages. This document will be updated in subsequent releases.
+This page contains information for developers who want to contribute to the project.
 
 ### Environment
 For ease of use, we will use GitHub Codespaces for the development of this project.
