@@ -12,3 +12,6 @@ Deployment should be done by a semi-technical person who will install and mainta
 * Open a command prompt or terminal on your computer
 * Change to the folder where you extracted the files from the .zip file
 * Run the program using the command `dotnet StreamTracker.dll`
+
+### User Documentation
+* For information on using the program once it is running, visit [https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation](https://github.com/cwpugh/CS690-StreamTrackerProject/wiki/User-Documentation)
